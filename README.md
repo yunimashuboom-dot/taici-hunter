@@ -29,7 +29,7 @@
 
 ## 使用方法
 
-1. 解压下载的压缩包
+1. 解压程序包，再把模型包解压到同一个文件夹（提示合并时选合并）
 2. 双击 `台词猎人.exe`
 3. 点「+ 文件夹」把视频加进来
 4. 选中视频，点「生成字幕」
@@ -40,9 +40,15 @@
 
 ## 下载
 
-见仓库右侧 [Releases](../../releases)。
+到 [v1.0 Release 页面](https://github.com/yunimashuboom-dot/taici-hunter/releases/tag/v1.0) 下载这两个文件：
 
-当前版本仍在整理中，Release 即将发布。
+- `taici-hunter-program-v1.0.zip`（程序，约 1.5 GB）
+- `taici-hunter-model-v1.0.zip`（语音模型，约 1.4 GB）
+
+**两个都要下载。**&#8203; 先解压程序包，再把模型包解压到同一个文件夹（弹出合并提示时选「合并 / 全部是」），然后双击 `台词猎人.exe` 即可使用。缺模型无法生成字幕。
+
+> 页面下方的 `Source code (zip)` / `Source code (tar.gz)` 是源码包，不用下载。
+
 
 ## 隐私
 
